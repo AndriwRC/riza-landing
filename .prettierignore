@@ -1,0 +1,9 @@
+node_modules
+dist
+public
+dist-ssr
+# Config files
+*.config.mjs
+*.config.cjs
+*.config.js
+tsconfig.json
