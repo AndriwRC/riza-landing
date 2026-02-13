@@ -1,0 +1,36 @@
+---
+import isotype from "../../assets/isotype.svg";
+import logotype from "../../assets/logotype.svg";
+
+import { Image } from "astro:assets";
+---
+
+<header
+  class="fixed top-0 z-50 w-full border-b border-stone-600/10 bg-stone-50/80 backdrop-blur-md"
+>
+  <div class="container mx-auto flex items-center justify-between px-6 py-4">
+    <div class="flex items-center gap-6">
+      <Image src={isotype} alt="Isotipo" class="h-10 w-10 object-contain" />
+      <Image src={logotype} alt="Logotipo" class="h-8 w-fit object-contain" />
+    </div>
+    <nav class="hidden items-center gap-8 font-medium md:flex">
+      <a
+        class="hover:text-success-600 text-stone-800 transition-colors"
+        href="#como-funciona">Cómo funciona</a
+      >
+      <a
+        class="hover:text-success-600 text-stone-800 transition-colors"
+        href="#precios">Precios</a
+      >
+      <a
+        class="hover:text-success-600 text-stone-800 transition-colors"
+        href="#entrenadores">Profes</a
+      >
+      <button
+        class="bg-danger-600 shadow-danger-600/20 rounded-full px-6 py-2.5 font-semibold text-stone-50 shadow-lg transition-all hover:cursor-pointer hover:brightness-105"
+      >
+        Descubre la mejor actividad
+      </button>
+    </nav>
+  </div>
+</header>
