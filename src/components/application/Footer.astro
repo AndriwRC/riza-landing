@@ -1,0 +1,83 @@
+---
+import isotype from "../../assets/isotype.svg";
+import logotype from "../../assets/logotype.svg";
+import { Image } from "astro:assets";
+import { LuFacebook, LuInstagram } from "react-icons/lu";
+---
+
+<footer class="bg-stone-800 pt-16 pb-20 text-stone-50 md:pt-20 md:pb-32">
+  <div class="container mx-auto px-6">
+    <div class="mb-16 grid gap-12 md:grid-cols-4">
+      <div class="col-span-2">
+        <div class="mb-6 flex items-center gap-2">
+          <div class="flex items-center gap-6">
+            <Image
+              src={isotype}
+              alt="Isotipo"
+              class="h-10 w-10 object-contain"
+            />
+            <Image
+              src={logotype}
+              alt="Logotipo"
+              class="h-8 w-fit object-contain"
+            />
+          </div>
+        </div>
+        <p class="max-w-sm text-stone-400">
+          Creciendo juntos las raíces de un futuro mejor para los niños de
+          Colombia. Democratizando el deporte y la cultura.
+        </p>
+      </div>
+      <div>
+        <h5 class="mb-6 font-bold text-stone-50">Explorar</h5>
+        <ul class="space-y-4 text-stone-400">
+          <li>
+            <a class="transition-colors hover:text-stone-50" href="#"
+              >Actividades</a
+            >
+          </li>
+          <li>
+            <a class="transition-colors hover:text-stone-50" href="#"
+              >Entrenadores</a
+            >
+          </li>
+          <li>
+            <a class="transition-colors hover:text-stone-50" href="#"
+              >Planes de Pago</a
+            >
+          </li>
+        </ul>
+      </div>
+      <div>
+        <h5 class="mb-6 font-bold text-stone-50">Contacto</h5>
+        <ul class="space-y-4 text-stone-400">
+          <li>info@riza.co</li>
+          <li>Barranquilla, Colombia</li>
+          <li>
+            <div class="flex gap-4 pt-2">
+              <a
+                href="#"
+                class="cursor-pointer text-stone-400 transition-colors hover:text-stone-50"
+                aria-label="Facebook"
+              >
+                <LuFacebook size={24} />
+              </a>
+              <a
+                href="#"
+                class="cursor-pointer text-stone-400 transition-colors hover:text-stone-50"
+                aria-label="Instagram"
+              >
+                <LuInstagram size={24} />
+              </a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div
+      class="border-t border-stone-50/10 pt-8 text-center text-sm text-stone-500"
+    >
+      © 2026 Riza Colombia. Todos los derechos reservados.
+    </div>
+  </div>
+</footer>

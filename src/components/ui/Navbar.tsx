@@ -40,7 +40,7 @@ export function Navigation() {
   return (
     <nav>
       {/* Desktop Navigation */}
-      <div className="hidden items-center gap-4 lg:gap-8 font-medium md:flex">
+      <div className="hidden items-center gap-4 font-medium md:flex lg:gap-8">
         <a
           className="hover:text-success-600 text-stone-800 transition-colors"
           href="#como-funciona"
@@ -81,7 +81,7 @@ export function Navigation() {
           aria-hidden={!showOverlay}
         >
           <div
-            className={`absolute right-0 top-0 h-full w-64 bg-white shadow-xl transition-transform duration-300 ease-out ${panelVisible ? "translate-x-0" : "translate-x-full"}`}
+            className={`absolute top-0 right-0 h-full w-64 bg-white shadow-xl transition-transform duration-300 ease-out ${panelVisible ? "translate-x-0" : "translate-x-full"}`}
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-between border-b border-stone-200 p-4">
