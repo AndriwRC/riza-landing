@@ -1,1 +1,50 @@
 @import "tailwindcss";
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans Variable', sans-serif;
+
+  --color-warning-50: oklch(0.991 0.01 87.41);
+  --color-warning-100: oklch(0.983 0.02 87.48);
+  --color-warning-200: oklch(0.957 0.053 89.47);
+  --color-warning-300: oklch(0.939 0.078 91.54);
+  --color-warning-400: oklch(0.913 0.125 93.73);
+  --color-warning-500: oklch(0.896 0.164 95.45);
+  --color-warning-600: oklch(0.875 0.172 95.9);
+  --color-warning-700: oklch(0.689 0.136 96.32);
+  --color-warning-800: oklch(0.509 0.1 96.14);
+  --color-warning-900: oklch(0.319 0.063 96.22);
+  --color-warning-950: oklch(0.232 0.046 95.75);
+  --color-success-50: oklch(0.946 0.075 166.05);
+  --color-success-100: oklch(0.893 0.167 165.44);
+  --color-success-200: oklch(0.815 0.163 165.52);
+  --color-success-300: oklch(0.733 0.147 165.43);
+  --color-success-400: oklch(0.657 0.131 165.67);
+  --color-success-500: oklch(0.573 0.114 165.68);
+  --color-success-600: oklch(0.494 0.099 165.54);
+  --color-success-700: oklch(0.403 0.081 165.53);
+  --color-success-800: oklch(0.31 0.062 165.92);
+  --color-success-900: oklch(0.228 0.045 164.89);
+  --color-success-950: oklch(0.174 0.035 163.66);
+  --color-info-50: oklch(0.972 0.029 204.45);
+  --color-info-100: oklch(0.941 0.06 205.23);
+  --color-info-200: oklch(0.882 0.135 202.66);
+  --color-info-300: oklch(0.829 0.14 202.28);
+  --color-info-400: oklch(0.778 0.132 202.27);
+  --color-info-500: oklch(0.727 0.123 202.26);
+  --color-info-600: oklch(0.672 0.114 202.28);
+  --color-info-700: oklch(0.543 0.092 201.63);
+  --color-info-800: oklch(0.406 0.069 201.81);
+  --color-info-900: oklch(0.27 0.046 201.74);
+  --color-info-950: oklch(0.202 0.034 201.46);
+  --color-danger-50: oklch(0.967 0.015 7.61);
+  --color-danger-100: oklch(0.935 0.029 9.79);
+  --color-danger-200: oklch(0.878 0.057 11.6);
+  --color-danger-300: oklch(0.813 0.094 11.88);
+  --color-danger-400: oklch(0.75 0.137 11.85);
+  --color-danger-500: oklch(0.686 0.183 13.21);
+  --color-danger-600: oklch(0.629 0.229 14.49);
+  --color-danger-700: oklch(0.507 0.185 14.39);
+  --color-danger-800: oklch(0.39 0.142 14.61);
+  --color-danger-900: oklch(0.262 0.095 14.93);
+  --color-danger-950: oklch(0.207 0.075 15.03);
+}

@@ -2,8 +2,12 @@ node_modules
 dist
 public
 dist-ssr
+.vscode
 # Config files
 *.config.mjs
 *.config.cjs
 *.config.js
+.prettierrc
+package.json
+package-lock.json
 tsconfig.json
