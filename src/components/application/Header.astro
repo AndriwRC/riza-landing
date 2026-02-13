@@ -1,6 +1,7 @@
 ---
 import isotype from "../../assets/isotype.svg";
 import logotype from "../../assets/logotype.svg";
+import { Navigation } from "../ui/Navbar.tsx";
 
 import { Image } from "astro:assets";
 ---
@@ -13,24 +14,6 @@ import { Image } from "astro:assets";
       <Image src={isotype} alt="Isotipo" class="h-10 w-10 object-contain" />
       <Image src={logotype} alt="Logotipo" class="h-8 w-fit object-contain" />
     </div>
-    <nav class="hidden items-center gap-8 font-medium md:flex">
-      <a
-        class="hover:text-success-600 text-stone-800 transition-colors"
-        href="#como-funciona">Cómo funciona</a
-      >
-      <a
-        class="hover:text-success-600 text-stone-800 transition-colors"
-        href="#precios">Precios</a
-      >
-      <a
-        class="hover:text-success-600 text-stone-800 transition-colors"
-        href="#entrenadores">Profes</a
-      >
-      <button
-        class="bg-danger-600 shadow-danger-600/20 rounded-full px-6 py-2.5 font-semibold text-stone-50 shadow-lg transition-all hover:cursor-pointer hover:brightness-105"
-      >
-        Descubre la mejor actividad
-      </button>
-    </nav>
+    <Navigation client:load />
   </div>
 </header>
