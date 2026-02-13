@@ -67,7 +67,7 @@ export function Navigation() {
       {/* Mobile Menu Button */}
       <button
         onClick={toggleMenu}
-        className="flex items-center justify-center rounded-lg p-2 text-stone-800 transition-colors hover:bg-stone-100 md:hidden"
+        className="flex items-center justify-center rounded-lg p-2 text-stone-600 transition-colors hover:bg-stone-100 md:hidden"
         aria-label="Toggle menu"
       >
         <LuMenu className="h-6 w-6" />
@@ -88,7 +88,7 @@ export function Navigation() {
               <span className="font-semibold text-stone-800">Menú</span>
               <button
                 onClick={closeMenu}
-                className="rounded-lg p-2 text-stone-800 transition-colors hover:bg-stone-100"
+                className="rounded-lg p-2 text-stone-600 transition-colors hover:bg-stone-100"
                 aria-label="Close menu"
               >
                 <LuX className="h-6 w-6" />
