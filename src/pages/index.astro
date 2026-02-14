@@ -11,6 +11,7 @@ import {
 } from "react-icons/lu";
 import Hero from "../components/application/Hero.astro";
 import Layout from "../layouts/Layout.astro";
+import CTA from "../components/application/CTA.astro";
 
 const painPointCards = [
   {
@@ -78,7 +79,7 @@ const painPointCards = [
     </div>
   </section>
   <section
-    class="bg-success-50 relative overflow-hidden py-20"
+    class="bg-success-50/30 relative overflow-hidden py-20"
     id="como-funciona"
   >
     <div class="container mx-auto px-6">
@@ -225,4 +226,5 @@ const painPointCards = [
       </div>
     </div>
   </section>
+  <CTA />
 </Layout>
