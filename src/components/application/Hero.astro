@@ -1,5 +1,6 @@
 ---
 import { LuHandHeart, LuChartNoAxesCombined } from "react-icons/lu";
+import { WhatsAppContactButton } from "../base/WhatsAppContactButton";
 ---
 
 <section class="relative overflow-hidden pt-12 pb-20">
@@ -27,15 +28,11 @@ import { LuHandHeart, LuChartNoAxesCombined } from "react-icons/lu";
       </p>
       <div class="flex flex-col gap-4 sm:flex-row">
         <button
-          class="bg-danger-600 rounded-full px-8 py-4 text-lg font-bold text-stone-50 transition-all duration-300 hover:cursor-pointer hover:shadow-xl hover:brightness-110"
+          class="bg-danger-600 w-full rounded-full px-8 py-4 text-lg font-bold text-stone-50 transition-all duration-300 hover:cursor-pointer hover:shadow-xl hover:brightness-110 sm:w-auto"
         >
           Encontrar una actividad
         </button>
-        <button
-          class="border-success-600/20 hover:text-success-600 hover:border-success-500 rounded-full border-2 bg-stone-50 px-8 py-4 text-lg font-bold text-stone-500 backdrop-blur transition-all duration-300 hover:cursor-pointer"
-        >
-          Conoce más
-        </button>
+        <WhatsAppContactButton client:load variant="outline" size="lg" block />
       </div>
     </div>
     <div class="relative w-full lg:w-1/2">

@@ -1,3 +1,7 @@
+---
+import { WhatsAppContactButton } from "../base/WhatsAppContactButton.jsx";
+---
+
 <section class="bg-warning-50 relative overflow-hidden py-24">
   <div
     class="bg-warning-200 blob-shape absolute top-0 right-0 -mt-10 -mr-10 h-40 w-40 md:-mt-20 md:-mr-20 md:h-80 md:w-80"
@@ -20,15 +24,11 @@
         class="flex w-full flex-col items-center justify-center gap-4 sm:flex-row"
       >
         <button
-          class="bg-danger-600 rounded-full px-8 py-4 text-lg font-bold text-stone-50 transition-all duration-300 hover:cursor-pointer hover:shadow-xl hover:brightness-110"
+          class="bg-danger-600 w-full rounded-full px-8 py-4 text-lg font-bold text-stone-50 transition-all duration-300 hover:cursor-pointer hover:shadow-xl hover:brightness-110 sm:w-auto"
         >
           Encontrar una actividad
         </button>
-        <button
-          class="border-success-600/20 hover:text-success-600 hover:border-success-500 rounded-full border-2 bg-stone-50 px-8 py-4 text-lg font-bold text-stone-500 backdrop-blur transition-all duration-300 hover:cursor-pointer"
-        >
-          Conoce más
-        </button>
+        <WhatsAppContactButton client:load variant="outline" size="lg" block />
       </div>
     </div>
   </div>
