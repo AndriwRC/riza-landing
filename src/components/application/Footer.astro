@@ -9,17 +9,17 @@ import { LuFacebook, LuInstagram } from "react-icons/lu";
   <div class="container mx-auto px-6">
     <div class="mb-16 grid gap-12 md:grid-cols-4">
       <div class="col-span-2">
-        <div class="mb-6 flex items-center gap-2">
-          <div class="flex items-center gap-6">
+        <div class="mb-6 flex max-w-sm items-center gap-2">
+          <div class="flex w-full flex-col items-center justify-center gap-2">
             <Image
               src={isotype}
               alt="Isotipo"
-              class="h-10 w-10 object-contain"
+              class="h-14 w-14 object-contain"
             />
             <Image
               src={logotype}
               alt="Logotipo"
-              class="h-8 w-fit object-contain"
+              class="h-10 w-fit object-contain"
             />
           </div>
         </div>
@@ -32,18 +32,20 @@ import { LuFacebook, LuInstagram } from "react-icons/lu";
         <h5 class="mb-6 font-bold text-stone-50">Explorar</h5>
         <ul class="space-y-4 text-stone-400">
           <li>
-            <a class="transition-colors hover:text-stone-50" href="#"
+            <a
+              class="transition-colors hover:text-stone-50"
+              href="#como-funciona">Cómo funciona</a
+            >
+          </li>
+          <li>
+            <a class="transition-colors hover:text-stone-50" href="/actividades"
               >Actividades</a
             >
           </li>
           <li>
-            <a class="transition-colors hover:text-stone-50" href="#"
-              >Entrenadores</a
-            >
-          </li>
-          <li>
-            <a class="transition-colors hover:text-stone-50" href="#"
-              >Planes de Pago</a
+            <a
+              class="transition-colors hover:text-stone-50"
+              href="/comercios-aliados">Comercios Aliados</a
             >
           </li>
         </ul>
