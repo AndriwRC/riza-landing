@@ -7,6 +7,7 @@ import {
   LuTreePine,
   LuLeaf,
   LuDroplet,
+  LuBrain,
 } from "react-icons/lu";
 import Hero from "../components/application/Hero.astro";
 import Layout from "../layouts/Layout.astro";
@@ -57,9 +58,9 @@ const painPointCards = [
           painPointCards.map((card) => {
             const Icon = card.icon;
             return (
-              <article class="flex flex-col gap-4 rounded-2xl border border-stone-600/10 bg-stone-50 p-4 md:p-6">
+              <article class="bg-danger-50 flex flex-col gap-4 rounded-2xl border border-stone-600/10 p-4 md:p-6">
                 <div class="flex items-center justify-start gap-4">
-                  <div class="bg-danger-500/20 text-danger-500 flex h-12 w-12 shrink-0 items-center justify-center rounded-full">
+                  <div class="bg-danger-100 text-danger-500 flex h-12 w-12 shrink-0 items-center justify-center rounded-full">
                     <Icon className="text-2xl" />
                   </div>
                   <h3 class="text-danger-600 text-lg font-bold">
@@ -76,7 +77,10 @@ const painPointCards = [
       </div>
     </div>
   </section>
-  <section class="relative bg-stone-100 overflow-hidden py-20" id="como-funciona">
+  <section
+    class="bg-success-50 relative overflow-hidden py-20"
+    id="como-funciona"
+  >
     <div class="container mx-auto px-6">
       <div class="mb-20 text-center">
         <h2 class="mb-4 text-4xl font-bold text-stone-800">
@@ -118,7 +122,7 @@ const painPointCards = [
           </div>
         </div>
         <div class="relative mb-32 flex w-full items-center justify-between">
-          <div class="w-[45%] md:pr-8 text-right">
+          <div class="w-[45%] text-right md:pr-8">
             <div class="mb-2 md:hidden">
               <h4 class="text-success-600 text-2xl font-bold">El Riego</h4>
             </div>
@@ -134,7 +138,7 @@ const painPointCards = [
           >
             <LuDroplet className="text-2xl" />
           </div>
-          <div class="hidden w-[45%] md:pl-8 md:block">
+          <div class="hidden w-[45%] md:block md:pl-8">
             <h4 class="text-success-600 text-2xl font-bold">El Riego</h4>
             <p class="text-stone-600">
               Financiamos el programa para que el dinero no sea un freno.
@@ -162,6 +166,59 @@ const painPointCards = [
             </h5>
             <p class="text-stone-600">
               Tus hijos desarrollan disciplina, salud y nuevas amistades.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="bg-stone-100 py-24" id="beneficios">
+    <div class="mx-auto max-w-7xl px-6 text-center">
+      <div class="mx-auto max-w-3xl space-y-8">
+        <div
+          class="text-success-500 bg-success-600/10 mx-auto flex h-24 w-24 items-center justify-center rounded-full"
+        >
+          <LuBrain className="text-4xl" />
+        </div>
+        <h2 class="text-4xl font-bold text-stone-800">
+          Los entrenadores brillan cuando son valorados
+        </h2>
+        <p class="text-xl leading-relaxed text-stone-600">
+          En Riza, no solo conectamos niños; empoderamos a los formadores. Al
+          asegurar sus pagos y brindarles soporte administrativo, ellos pueden
+          enfocarse en lo que mejor hacen: <span
+            class="text-success-600 font-bold">inspirar a tu hijo.</span
+          >
+        </p>
+        <div class="grid grid-cols-1 gap-4 py-8 md:grid-cols-3">
+          <div
+            class="border-success-600/10 rounded-2xl border bg-stone-100 p-4"
+          >
+            <p class="text-success-600 text-3xl font-bold">100%</p>
+            <p
+              class="text-xs font-medium tracking-wider text-stone-600 uppercase"
+            >
+              Pago garantizado
+            </p>
+          </div>
+          <div
+            class="border-success-600/10 rounded-2xl border bg-stone-100 p-4"
+          >
+            <p class="text-success-600 text-3xl font-bold">0%</p>
+            <p
+              class="text-xs font-medium tracking-wider text-stone-600 uppercase"
+            >
+              Carga administrativa
+            </p>
+          </div>
+          <div
+            class="border-success-600/10 rounded-2xl border bg-stone-100 p-4"
+          >
+            <p class="text-success-600 text-3xl font-bold">100%</p>
+            <p
+              class="text-xs font-medium tracking-wider text-stone-600 uppercase"
+            >
+              Impacto positivo
             </p>
           </div>
         </div>
