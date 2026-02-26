@@ -1,5 +1,6 @@
 ---
-import { WhatsAppContactButton } from "../base/WhatsAppContactButton.jsx";
+import { Button } from "../base/Button";
+import { WhatsAppContactButton } from "../ui/WhatsAppContactButton";
 ---
 
 <section class="bg-warning-50 relative overflow-hidden py-24">
@@ -21,12 +22,10 @@ import { WhatsAppContactButton } from "../base/WhatsAppContactButton.jsx";
         con Riza.
       </p>
       <div class="flex flex-col justify-center gap-4 sm:flex-row">
-        <button
-          class="bg-danger-600 w-full rounded-full px-8 py-4 text-lg font-bold text-stone-50 transition-all duration-300 hover:cursor-pointer hover:shadow-xl hover:brightness-110 sm:w-auto"
-        >
+        <Button href="/activities" variant="filled" color="contrast" size="lg" block external={false}>
           Encontrar una actividad
-        </button>
-        <WhatsAppContactButton client:load variant="outline" size="lg" block />
+        </Button>
+        <WhatsAppContactButton variant="outline" size="lg" block />
       </div>
     </div>
   </div>

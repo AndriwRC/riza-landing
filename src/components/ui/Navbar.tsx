@@ -1,6 +1,6 @@
 import { LuX, LuMenu } from "react-icons/lu";
 import { useState, useEffect } from "react";
-import { WhatsAppContactButton } from "../base/WhatsAppContactButton";
+import { WhatsAppContactButton } from "./WhatsAppContactButton";
 
 const ANIMATION_DURATION = 300;
 

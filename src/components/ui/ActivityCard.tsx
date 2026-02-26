@@ -1,4 +1,5 @@
 import { LuArrowRight, LuBaby, LuMapPin } from "react-icons/lu";
+import { Card, CardBody, CardImage } from "../base/Card";
 
 const CATEGORY_LABELS: Record<string, string> = {
   deporte: "Deporte",
@@ -31,8 +32,8 @@ export function ActivityCard({ activity }: ActivityCardProps) {
     : `+${data.age_range.min} años`;
 
   return (
-    <div className="flex h-full flex-col overflow-hidden rounded-2xl border border-stone-100 bg-stone-50 shadow-sm transition-all duration-300 hover:cursor-pointer hover:shadow-xl">
-      <div className="relative aspect-4/3 overflow-hidden">
+    <Card>
+      <CardImage>
         <img
           alt={data.title}
           className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
@@ -43,8 +44,8 @@ export function ActivityCard({ activity }: ActivityCardProps) {
             Clase de prueba GRATIS
           </span>
         </div>
-      </div>
-      <div className="flex grow flex-col p-6">
+      </CardImage>
+      <CardBody>
         <div className="mb-2 flex items-center gap-2">
           <span className="rounded-2xl bg-success-50 px-2 py-0.5 text-xs font-bold text-success-600">
             {categoryLabel}
@@ -82,7 +83,7 @@ export function ActivityCard({ activity }: ActivityCardProps) {
             <LuArrowRight className="text-lg" />
           </button>
         </div>
-      </div>
-    </div>
+      </CardBody>
+    </Card>
   );
 }

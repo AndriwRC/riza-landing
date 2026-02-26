@@ -58,7 +58,7 @@ function ActivitiesSection({ activities }: ActivitiesSectionProps) {
 
   return (
     <>
-      <section className="bg-warning-50/80 top-[80px] z-40 border-b border-stone-600/10 backdrop-blur-md md:sticky">
+      <section className="relative z-40 border-b border-stone-600/10 bg-warning-50/80 backdrop-blur-md md:sticky md:top-[80px]">
         <div className="container mx-auto px-6 py-4">
           <div className="flex flex-col items-center justify-between gap-4 lg:flex-row">
             <div className="flex w-full flex-wrap items-center gap-8 lg:w-auto">
