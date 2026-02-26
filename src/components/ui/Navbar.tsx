@@ -5,9 +5,9 @@ import { WhatsAppContactButton } from "../base/WhatsAppContactButton";
 const ANIMATION_DURATION = 300;
 
 const navLinks = [
-  { href: "#como-funciona", label: "Cómo funciona" },
-  { href: "/actividades", label: "Actividades" },
-  { href: "/comercios-aliados", label: "Comercios" },
+  { href: "/#como-funciona", label: "Cómo funciona" },
+  { href: "/activities", label: "Actividades" },
+  { href: "/partners", label: "Comercios" },
 ];
 
 export function Navigation() {

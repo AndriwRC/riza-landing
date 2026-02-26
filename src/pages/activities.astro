@@ -1,0 +1,16 @@
+---
+import Layout from "../layouts/Layout.astro";
+import ActivitiesSection from "../components/application/ActivitiesSection";
+import { getCollection } from "astro:content";
+
+const activities = await getCollection("activity");
+const serializedActivities = activities.map((a) => ({
+  id: a.id,
+  slug: a.id,
+  data: a.data,
+}));
+---
+
+<Layout>
+  <ActivitiesSection client:load activities={serializedActivities} />
+</Layout>
