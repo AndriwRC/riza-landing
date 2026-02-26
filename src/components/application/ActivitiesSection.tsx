@@ -58,10 +58,10 @@ function ActivitiesSection({ activities }: ActivitiesSectionProps) {
 
   return (
     <>
-      <section className="relative z-40 border-b border-stone-600/10 bg-warning-50/80 backdrop-blur-md md:sticky md:top-[80px]">
+      <section className="bg-warning-50/80 relative z-40 border-b border-stone-600/10 backdrop-blur-md md:sticky md:top-[80px]">
         <div className="container mx-auto px-6 py-4">
-          <div className="flex flex-col items-center justify-between gap-4 lg:flex-row">
-            <div className="flex w-full flex-wrap items-center gap-8 lg:w-auto">
+          <div className="flex flex-col items-center justify-between gap-4 xl:flex-row">
+            <div className="flex w-full flex-wrap items-center justify-between gap-4 lg:w-auto lg:gap-8">
               <div className="flex w-full items-center justify-between gap-2 md:w-fit">
                 <label
                   htmlFor="city"
@@ -93,11 +93,11 @@ function ActivitiesSection({ activities }: ActivitiesSectionProps) {
                 />
               </div>
             </div>
-            <div className="flex w-full items-center gap-4 lg:w-auto">
+            <div className="flex w-full items-center gap-4 xl:w-auto">
               <div className="relative grow">
                 <LuSearch className="absolute top-1/2 left-3 -translate-y-1/2 text-stone-600" />
                 <input
-                  className="focus:ring-success-600 w-full rounded-2xl border-none bg-stone-100 py-3 pr-4 pl-12 text-sm font-medium text-stone-600 outline-none focus:ring-2 lg:w-80"
+                  className="focus:ring-success-600 w-full rounded-2xl border-none bg-stone-100 py-3 pr-4 pl-12 text-sm font-medium text-stone-600 outline-none focus:ring-2 xl:w-80"
                   placeholder="Busca por nombre o club"
                   type="text"
                 />
@@ -115,7 +115,7 @@ function ActivitiesSection({ activities }: ActivitiesSectionProps) {
             </span>
           </h2>
         </div>
-        <div className="mx-auto grid max-w-2xs sm:max-w-none grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+        <div className="mx-auto grid max-w-2xs grid-cols-1 gap-8 sm:max-w-none sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
           {filteredActivities.map((activity) => (
             <ActivityCard key={activity.id} activity={activity} />
           ))}

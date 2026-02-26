@@ -76,14 +76,17 @@ export function Button({
   const variantClasses = variantColorClasses[variant][color];
   const sizeClassesStr = sizeClasses[size];
   const blockClasses = block ? "w-full sm:w-auto" : "";
-  const combinedClassName = `${baseClasses} ${variantClasses} ${sizeClassesStr} ${blockClasses} ${className}`.trim().replace(/\s+/g, " ");
+  const combinedClassName =
+    `${baseClasses} ${variantClasses} ${sizeClassesStr} ${blockClasses} ${className}`
+      .trim()
+      .replace(/\s+/g, " ");
 
   const iconWrapperClasses = `${iconSizeClasses[size]} [&>*]:size-full [&>*]:object-contain`;
 
   const content = (
     <>
       {icon && (
-        <span className={`shrink-0 flex ${iconWrapperClasses}`} aria-hidden>
+        <span className={`flex shrink-0 ${iconWrapperClasses}`} aria-hidden>
           {icon}
         </span>
       )}

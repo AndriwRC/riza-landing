@@ -16,10 +16,16 @@ interface CardProps {
   interactive?: boolean;
 }
 
-export function Card({ children, className = "", interactive = true }: CardProps) {
+export function Card({
+  children,
+  className = "",
+  interactive = true,
+}: CardProps) {
   return (
     <div
-      className={`${cardBaseClasses} ${interactive ? cardInteractiveClasses : ""} ${className}`.trim().replace(/\s+/g, " ")}
+      className={`${cardBaseClasses} ${interactive ? cardInteractiveClasses : ""} ${className}`
+        .trim()
+        .replace(/\s+/g, " ")}
     >
       {children}
     </div>
@@ -33,7 +39,11 @@ interface CardImageProps {
 
 export function CardImage({ children, className = "" }: CardImageProps) {
   return (
-    <div className={`relative aspect-4/3 overflow-hidden ${className}`.trim().replace(/\s+/g, " ")}>
+    <div
+      className={`relative aspect-4/3 overflow-hidden ${className}`
+        .trim()
+        .replace(/\s+/g, " ")}
+    >
       {children}
     </div>
   );
@@ -46,9 +56,12 @@ interface CardBodyProps {
 
 export function CardBody({ children, className = "" }: CardBodyProps) {
   return (
-    <div className={`flex grow flex-col p-6 ${className}`.trim().replace(/\s+/g, " ")}>
+    <div
+      className={`flex grow flex-col p-6 ${className}`
+        .trim()
+        .replace(/\s+/g, " ")}
+    >
       {children}
     </div>
   );
 }
-

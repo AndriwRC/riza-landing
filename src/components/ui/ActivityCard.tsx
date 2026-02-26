@@ -40,18 +40,18 @@ export function ActivityCard({ activity }: ActivityCardProps) {
           src={data.image}
         />
         <div className="absolute top-4 left-4">
-          <span className="rounded-2xl bg-success-600 px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider text-stone-50 shadow-lg">
+          <span className="bg-success-600 rounded-2xl px-3 py-1.5 text-[10px] font-bold tracking-wider text-stone-50 uppercase shadow-lg">
             Clase de prueba GRATIS
           </span>
         </div>
       </CardImage>
       <CardBody>
         <div className="mb-2 flex items-center gap-2">
-          <span className="rounded-2xl bg-success-50 px-2 py-0.5 text-xs font-bold text-success-600">
+          <span className="bg-success-50 text-success-600 rounded-2xl px-2 py-0.5 text-xs font-bold">
             {categoryLabel}
           </span>
         </div>
-        <h3 className="mb-2 text-lg font-bold text-stone-800 transition-colors group-hover:text-success-600">
+        <h3 className="group-hover:text-success-600 mb-2 text-lg font-bold text-stone-800 transition-colors">
           {data.title}
         </h3>
         <div className="mb-6 space-y-1">
@@ -66,7 +66,9 @@ export function ActivityCard({ activity }: ActivityCardProps) {
         </div>
         <div className="mt-auto flex items-center justify-between border-t border-stone-100 pt-4">
           <div>
-            <p className="text-[10px] font-bold uppercase text-stone-400">Desde</p>
+            <p className="text-[10px] font-bold text-stone-400 uppercase">
+              Desde
+            </p>
             <p className="text-xl font-bold text-stone-800">
               {Number(data.base_price).toLocaleString("es-CO", {
                 style: "currency",
@@ -78,7 +80,7 @@ export function ActivityCard({ activity }: ActivityCardProps) {
           </div>
           <button
             type="button"
-            className="rounded-xl bg-success-600/10 p-3 text-success-600 transition-colors hover:cursor-pointer hover:bg-success-700 hover:text-stone-50 active:bg-success-700 active:text-stone-50"
+            className="bg-success-600/10 text-success-600 hover:bg-success-700 active:bg-success-700 rounded-xl p-3 transition-colors hover:cursor-pointer hover:text-stone-50 active:text-stone-50"
           >
             <LuArrowRight className="text-lg" />
           </button>

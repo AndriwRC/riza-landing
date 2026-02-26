@@ -3,7 +3,14 @@
  * Custom dropdown with styled options list following the application design system.
  */
 import type { ReactNode } from "react";
-import { Children, Fragment, isValidElement, useEffect, useRef, useState } from "react";
+import {
+  Children,
+  Fragment,
+  isValidElement,
+  useEffect,
+  useRef,
+  useState,
+} from "react";
 import { LuChevronDown } from "react-icons/lu";
 
 const triggerBaseClasses =
@@ -23,7 +30,10 @@ interface SelectOption {
   disabled?: boolean;
 }
 
-interface SelectProps extends Omit<React.SelectHTMLAttributes<HTMLSelectElement>, "onChange"> {
+interface SelectProps extends Omit<
+  React.SelectHTMLAttributes<HTMLSelectElement>,
+  "onChange"
+> {
   icon?: ReactNode;
   className?: string;
   children?: ReactNode;
@@ -47,16 +57,25 @@ SelectItem.displayName = "SelectItem";
 function getOptionsFromChildren(children: ReactNode): SelectOption[] {
   const options: SelectOption[] = [];
   const isSelectItem = (el: React.ReactElement) =>
-    el.type === SelectItem || (el.type as { displayName?: string })?.displayName === "SelectItem";
+    el.type === SelectItem ||
+    (el.type as { displayName?: string })?.displayName === "SelectItem";
 
   Children.forEach(children, (child) => {
     if (!isValidElement(child)) return;
     if (child.type === Fragment) {
-      options.push(...getOptionsFromChildren((child.props as { children?: ReactNode }).children));
+      options.push(
+        ...getOptionsFromChildren(
+          (child.props as { children?: ReactNode }).children,
+        ),
+      );
       return;
     }
     const props = child.props as SelectItemProps;
-    if (isSelectItem(child) && "value" in props && typeof props.value === "string") {
+    if (
+      isSelectItem(child) &&
+      "value" in props &&
+      typeof props.value === "string"
+    ) {
       options.push({
         value: props.value,
         label: props.children ?? props.value,
@@ -89,7 +108,9 @@ function SelectComponent({
 
   const options = optionsProp ?? getOptionsFromChildren(children);
   const selectedOption = options.find((o) => o.value === currentValue);
-  const displayLabel = selectedOption ? selectedOption.label : (options[0]?.label ?? "");
+  const displayLabel = selectedOption
+    ? selectedOption.label
+    : (options[0]?.label ?? "");
 
   const handleSelect = (optionValue: string) => {
     if (!isControlled) setInternalValue(optionValue);
@@ -102,7 +123,10 @@ function SelectComponent({
   useEffect(() => {
     if (!isOpen) return;
     const handleClickOutside = (e: MouseEvent) => {
-      if (containerRef.current && !containerRef.current.contains(e.target as Node)) {
+      if (
+        containerRef.current &&
+        !containerRef.current.contains(e.target as Node)
+      ) {
         setIsOpen(false);
       }
     };
@@ -125,10 +149,15 @@ function SelectComponent({
         id={id}
         disabled={disabled}
         onClick={() => !disabled && setIsOpen((o) => !o)}
-        className={`${triggerBaseClasses} ${paddingLeft} ${paddingRight} text-left ${className}`.trim().replace(/\s+/g, " ")}
+        className={`${triggerBaseClasses} ${paddingLeft} ${paddingRight} text-left ${className}`
+          .trim()
+          .replace(/\s+/g, " ")}
       >
         {hasLeadingIcon && (
-          <span className="pointer-events-none absolute top-1/2 left-3 -translate-y-1/2 text-stone-600" aria-hidden>
+          <span
+            className="pointer-events-none absolute top-1/2 left-3 -translate-y-1/2 text-stone-600"
+            aria-hidden
+          >
             {icon}
           </span>
         )}
@@ -143,7 +172,11 @@ function SelectComponent({
         <ul
           id={id ? `${id}-listbox` : undefined}
           role="listbox"
-          aria-activedescendant={selectedOption ? `${id ?? "select"}-option-${currentValue}` : undefined}
+          aria-activedescendant={
+            selectedOption
+              ? `${id ?? "select"}-option-${currentValue}`
+              : undefined
+          }
           className={optionsListClasses}
         >
           {options.map((option) => (
@@ -162,12 +195,19 @@ function SelectComponent({
       )}
 
       {name && (
-        <input type="hidden" name={name} value={currentValue} readOnly aria-hidden />
+        <input
+          type="hidden"
+          name={name}
+          value={currentValue}
+          readOnly
+          aria-hidden
+        />
       )}
     </div>
   );
 }
 
-export const Select: typeof SelectComponent & { Item: typeof SelectItem } = Object.assign(SelectComponent, {
-  Item: SelectItem,
-});
+export const Select: typeof SelectComponent & { Item: typeof SelectItem } =
+  Object.assign(SelectComponent, {
+    Item: SelectItem,
+  });
