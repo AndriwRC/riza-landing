@@ -1,0 +1,11 @@
+---
+import Layout from "../layouts/Layout.astro";
+import PartnersSection from "../components/application/PartnersSection";
+import { getCollection } from "astro:content";
+
+const partners = await getCollection("partner");
+---
+
+<Layout>
+  <PartnersSection client:load partners={partners} />
+</Layout>
