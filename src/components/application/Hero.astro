@@ -1,7 +1,23 @@
 ---
 import { LuHandHeart, LuChartNoAxesCombined } from "react-icons/lu";
 import { Button } from "../base/Button";
+import { Carousel } from "../base/Carousel";
 import { WhatsAppContactButton } from "../ui/WhatsAppContactButton";
+
+const heroImages = [
+  {
+    src: "https://res.cloudinary.com/dv5yulwxh/image/upload/v1772644241/hero-1_gxhjjb.png",
+    alt: "Niño colombiano sonriente jugando fútbol en el campo",
+  },
+  {
+    src: "https://res.cloudinary.com/dv5yulwxh/image/upload/v1772645437/hero-2_qx2cig.png",
+    alt: "Niños practicando deporte en equipo",
+  },
+  {
+    src: "https://res.cloudinary.com/dv5yulwxh/image/upload/v1772645437/hero-3_cmysiu.png",
+    alt: "Niño disfrutando actividad extracurricular",
+  },
+];
 ---
 
 <section class="relative overflow-hidden pt-12 pb-20">
@@ -43,10 +59,10 @@ import { WhatsAppContactButton } from "../ui/WhatsAppContactButton";
     </div>
     <div class="relative w-full lg:w-1/2">
       <div class="relative z-10 overflow-hidden rounded-3xl shadow-2xl">
-        <img
-          class="h-[360px] w-full object-cover md:h-[500px]"
-          data-alt="Niño colombiano sonriente jugando fútbol en el campo"
-          src=""
+        <Carousel
+          client:load
+          images={heroImages}
+          imageClassName="h-[360px] w-full object-cover md:h-[500px]"
         />
         <div
           class="absolute inset-0 bg-linear-to-t from-stone-900/40 to-transparent"
