@@ -1,5 +1,6 @@
 import { LuArrowRight, LuBaby, LuMapPin } from "react-icons/lu";
 import { Card, CardBody, CardImage } from "../base/Card";
+import { Button } from "../base/Button";
 
 const CATEGORY_LABELS: Record<string, string> = {
   deporte: "Deporte",
@@ -21,7 +22,7 @@ export interface ActivityData {
 }
 
 export interface ActivityCardProps {
-  activity: { id: string; data: ActivityData };
+  activity: { id: string; slug?: string; data: ActivityData };
 }
 
 export function ActivityCard({ activity }: ActivityCardProps) {
@@ -78,12 +79,15 @@ export function ActivityCard({ activity }: ActivityCardProps) {
               <span className="text-sm font-medium text-stone-500">/mes</span>
             </p>
           </div>
-          <button
-            type="button"
-            className="bg-success-600/10 text-success-600 hover:bg-success-700 active:bg-success-700 rounded-xl p-3 transition-colors hover:cursor-pointer hover:text-stone-50 active:text-stone-50"
+          <Button
+            variant="filled"
+            href={`/activities/${activity.slug ?? activity.id}`}
+            external={false}
+            size="sm"
+            className="bg-success-600/10 text-success-600 hover:bg-success-700 active:bg-success-700 rounded-xl transition-colors hover:cursor-pointer hover:text-stone-50 active:text-stone-50"
           >
             <LuArrowRight className="text-lg" />
-          </button>
+          </Button>
         </div>
       </CardBody>
     </Card>
