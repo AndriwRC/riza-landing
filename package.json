@@ -15,9 +15,12 @@
     "check": "npm run format:check && npm run lint"
   },
   "dependencies": {
+    "@astrojs/markdoc": "^0.15.10",
     "@astrojs/netlify": "^6.6.4",
     "@astrojs/react": "^4.4.2",
     "@fontsource-variable/plus-jakarta-sans": "^5.2.8",
+    "@keystatic/astro": "^5.0.6",
+    "@keystatic/core": "^0.5.48",
     "@tailwindcss/vite": "^4.1.18",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
