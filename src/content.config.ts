@@ -8,7 +8,12 @@ const activity = defineCollection({
 });
 
 const partner = defineCollection({
-  loader: file("./src/data/partners.json"),
+  loader: file("./src/data/partners.json", {
+    parser: (content): Record<string, unknown>[] => {
+      const data = JSON.parse(content) as { items: Record<string, unknown>[] };
+      return data.items;
+    },
+  }),
   schema: partnerSchema,
 });
 
