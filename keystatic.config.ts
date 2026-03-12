@@ -1,8 +1,12 @@
 import { config, fields, collection, singleton } from "@keystatic/core";
 
+const REPO_OWNER = process.env.KEYSTATIC_GITHUB_REPO_OWNER;
+const REPO_NAME = process.env.KEYSTATIC_GITHUB_REPO_NAME;
+
 export default config({
   storage: {
-    kind: "local",
+    kind: "github",
+    repo: `${REPO_OWNER}/${REPO_NAME}`,
   },
   collections: {
     activities: collection({
